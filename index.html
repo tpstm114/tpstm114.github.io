@@ -104,6 +104,18 @@ footer p{margin:4px 0;max-width:70ch}
  .ocb .og{flex:none;font-size:24px;padding:22px 34px}
  .ocb:hover .og{transform:scale(1.04)}
 }
+@media(min-width:900px){/* 오픈톡 배너 줄바꿈 방지 + 헤더/배너 '쓸어담기' 글씨 크기 통일 (11/29) */
+ main.wrap>.ocb{padding:24px 28px;gap:16px 28px}
+ .ocb .ol{width:110px;height:110px}
+ .hd h1,.ocb .ot em{font-size:42px}
+ .ocb .od{min-width:0}.ocb .od b,.ocb .od small{white-space:nowrap}
+ .ocb .od b{font-size:24px}.ocb .od small{font-size:16px}
+ .ocb .og{font-size:20px;padding:18px 26px;white-space:nowrap}
+}
+@media(min-width:1300px){
+ main.wrap>.ocb{padding:28px 40px;gap:20px 40px}.ocb .ol{width:130px;height:130px}
+ .hd h1,.ocb .ot em{font-size:48px}.ocb .od b{font-size:30px}.ocb .od small{font-size:19px}.ocb .og{font-size:24px;padding:22px 34px}
+}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </style></head><body>
 <div class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
