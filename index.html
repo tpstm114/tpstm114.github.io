@@ -83,6 +83,27 @@ footer p{margin:4px 0;max-width:70ch}
  .banner .t{font-size:14px}.banner .n{font-size:18px}.banner .p{font-size:25px}.ocb{font-size:16px}.ocb b{font-size:19px}
  footer{font-size:15px}
 }
+
+/* 오픈톡 히어로 배너 (11/29 대표 요청: 인스타 커버처럼 크게) */
+.ocb{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:12px 14px 0;padding:18px 16px;border-radius:18px;color:#191919;text-decoration:none;
+ background:repeating-conic-gradient(from 0deg at 50% 50%,#ffc21a 0 7.5deg,#ffd447 7.5deg 15deg);box-shadow:0 4px 0 #e0a100}
+.ocb .ol{width:72px;height:72px;border-radius:50%;background:#fff7e0;border:4px solid #fff;flex:none;object-fit:cover}
+.ocb .ot{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:none}
+.ocb .ot em{font:400 26px/1 "Black Han Sans",sans-serif;font-style:normal;letter-spacing:.5px}
+.ocb .o1{color:#fff;-webkit-text-stroke:1.5px #d8281e;text-shadow:2px 2px 0 #d8281e}
+.ocb .o2{color:#fff;background:#e5352b;padding:6px 12px 5px;border-radius:10px;border:3px solid #fff;box-shadow:0 3px 0 #b51d14}
+.ocb .od{flex:1;min-width:180px;display:flex;flex-direction:column;gap:4px}
+.ocb .od b{font-size:18px;font-weight:900}.ocb .od small{font-size:13px;line-height:1.55;font-weight:600}
+.ocb .og{flex:1 1 100%;text-align:center;font-style:normal;font-weight:900;font-size:17px;background:#191919;color:#fee500;padding:13px;border-radius:999px}
+@media(min-width:900px){
+ main.wrap>.ocb{grid-column:1/-1;order:-1;margin:20px 0 0;padding:28px 40px;gap:20px 40px;flex-wrap:nowrap}
+ main.wrap>.banner{grid-column:1/-1}
+ .ocb .ol{width:130px;height:130px;border-width:6px}
+ .ocb .ot em{font-size:48px}.ocb .o2{padding:10px 20px 8px;border-width:4px;border-radius:14px}
+ .ocb .od b{font-size:30px}.ocb .od small{font-size:19px}
+ .ocb .og{flex:none;font-size:24px;padding:22px 34px}
+ .ocb:hover .og{transform:scale(1.04)}
+}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </style></head><body>
 <div class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
@@ -92,7 +113,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </div></div>
 <main class="wrap">
 <a class="banner" id="hero" target="_blank" rel="noopener sponsored"></a>
-<a class="ocb" id="ocb" href="#" target="_blank" rel="noopener" hidden><b>💬</b><span><b>특가 알림 오픈톡방</b><br>매일 7~23시 새 특가 · 1:1 문의 24시간</span><i>입장 ›</i></a>
+<a class="ocb" id="ocb" href="#" target="_blank" rel="noopener" hidden><img class="ol" src="logo.png" alt=""><span class="ot"><em class="o1">핫딜</em><em class="o2">쓸어담기</em></span><span class="od"><b>특가 알림 오픈톡방</b><small>⏰ 매일 7~23시 새 특가<br>💬 찾는 상품 1:1 문의 24시간<br>🙈 닉네임으로 편하게 참여</small></span><i class="og">💬 오픈톡 입장하기 ›</i></a>
 <div class="icons" id="icons"></div>
 <div class="sec"><h2 id="ttl">나를 위한 특가</h2><select id="sort" aria-label="정렬"><option value="disc">할인 큰 순</option><option value="new">최근 순</option><option value="low">낮은 가격 순</option></select></div>
 <label class="search">🔍<input id="q" type="search" placeholder="상품 이름으로 찾기" aria-label="상품 검색"></label>
