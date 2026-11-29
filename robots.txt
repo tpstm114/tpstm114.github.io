@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tpstm114.github.io/sitemap.xml
