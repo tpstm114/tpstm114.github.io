@@ -146,7 +146,7 @@ const raw=JSON.parse(document.getElementById('data').textContent||'[]');const al
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n||0).toLocaleString('ko-KR')+'원';
-const safe=u=>/^https:\/\/link\.coupang\.com\//.test(u||'')?u:'#';
+const safe=u=>/^https:\/\/(link\.coupang\.com|toss\.shopping)\//.test(u||'')?u:'#';
 const img=x=>/^https:\/\//.test(x.image||'')?`<img class="p" src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.className='m';this.src='logo.png'">`:`<img class="m" src="logo.png" alt="">`;
 if(/^https:\/\/open\.kakao\.com\//.test(OPENCHAT)){for(const id of ['oc','ocb']){$(id).href=OPENCHAT;$(id).hidden=false}}
 let cat='all';
